@@ -2,7 +2,6 @@ Welcome to the matomatpy wiki!
 
 ## Requirements
 * [Backlog](Backlog)
-* [Definition of Done](DoD)
 
 ## Documentation
 * Usage
