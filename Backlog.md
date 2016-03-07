@@ -8,12 +8,10 @@ Rights:
 * Buy beverages
 * Open Fridge
 * Show Statistics
-* Deposit Credits on own account
-* Deposit Credits on other accounts
-* Show order history for own account
-* Show order history for other accounts
-* Change Password / RFID on own account
-* Change Password / RFID on other accounts
+* Deposit Credits
+* Show History
+* Change Password / RFID
+* Manage Accounts
 * Manage Beverages
 
 Default Roles:
@@ -21,9 +19,9 @@ Default Roles:
   * Buy beverages
 * User
   * Buy beverages
-  * Show order history for own account
-  * Deposit Credits on own account
-  * Change Password / RFID on own account
+  * Show History
+  * Deposit Credits
+  * Change Password / RFID
 * Admin
   * All 
 
@@ -39,7 +37,7 @@ Default Roles:
 * Show Menu after Login
 
 #### Menu
-* Show Functions the user have rights for
+* Show Functions the user has rights for
 
 #### Function: Open Fridge
 * Open Fridge
@@ -53,21 +51,22 @@ Default Roles:
 * Select Chart
   * beverages total per time
   * distribution beverages
+* Show Chart
 
 #### Function: Manage Beverages
 * Create new beverage
 * Update / Delete existing beverage
 
-#### Function: Show Order History
-* Select Account if user has right for other accounts
-* print a scrollable list of transactions
+#### Function: Show History
+* Show All or Select Account if user has right to manage Accounts
+* print a scrollable list of Interactions
 
 #### Function: Deposit Credits 
-* Select Account if user has right for other accounts
+* Select Account if user has right to manage Accounts
 * Change Balance
 
 #### Function: Change Password / RFID
-* Select Account if user has right for other accounts
+* Select Account if user has right to manage Accounts
 * Set new Authentication Method
 * Read new Password / RFID
 * Logout
