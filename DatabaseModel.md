@@ -20,14 +20,7 @@
 #### Role
 * id
 * name
-
-#### Right
-* id 
-* name
-
-#### RoleRight
-* role -> Role
-* right -> Right
+* rights - []
 
 #### Order
 * id
