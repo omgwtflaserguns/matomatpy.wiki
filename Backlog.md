@@ -41,11 +41,13 @@ Default Roles:
 
 #### Function: Open Fridge
 * Open Fridge
+* Write Interaction
 
 #### Function: Buy beverages
 * Select beverage 
 * subtract price from user account credits
 * Open fridge
+* Write Interaction
 
 #### Function: Show Statistics
 * Select Chart
@@ -56,6 +58,7 @@ Default Roles:
 #### Function: Manage Beverages
 * Create new beverage
 * Update / Delete existing beverage
+* Write Interaction
 
 #### Function: Show History
 * Show All or Select Account if user has right to manage Accounts
@@ -64,12 +67,14 @@ Default Roles:
 #### Function: Deposit Credits 
 * Select Account if user has right to manage Accounts
 * Change Balance
+* Write Interaction
 
 #### Function: Change Password / RFID
 * Select Account if user has right to manage Accounts
 * Set new Authentication Method
 * Read new Password / RFID
 * Logout
+* Write Interaction
 
 ## Done
 
