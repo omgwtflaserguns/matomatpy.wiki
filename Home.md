@@ -8,5 +8,6 @@ Welcome to the matomatpy wiki!
 * Development
   * [Tools and Framworks](ToolsAndFrameworks)
   * [Database Model](DatabaseModel)
+  * [How to Develop](HowToDevelop)
 
  
