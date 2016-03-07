@@ -5,14 +5,14 @@ See [Database Model](DatabaseModel)
 
 #### Role Based Rights 
 Rights:
-* Buy beverages
-* Open Fridge
-* Show Statistics
-* Deposit Credits
-* Show History
-* Change Password / RFID
-* Manage Accounts
-* Manage Beverages
+* bb - Buy beverages
+* of - Open Fridge
+* ss - Show Statistics
+* dc - Deposit Credits
+* sh - Show History
+* cp - Change Password / RFID
+* ma - Manage Accounts
+* mb - Manage Beverages
 
 Default Roles:
 * Guest
