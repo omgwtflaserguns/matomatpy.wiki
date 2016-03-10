@@ -5,8 +5,7 @@ Welcome to the matomatpy wiki!
 
 ## Documentation
 * Usage
-* Development
-  * [Tools and Framworks](ToolsAndFrameworks)
+* Development  
   * [Database Model](DatabaseModel)
 
  
