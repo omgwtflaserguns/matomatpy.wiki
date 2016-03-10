@@ -25,6 +25,10 @@ Default Roles:
 * Admin
   * All 
 
+#### Language Support
+* Language can be set per User
+* Possibility to easily add new Languages in the future
+ 
 #### Console Interface
 * Maximum of 16 Colors
 * Usable in default console size
