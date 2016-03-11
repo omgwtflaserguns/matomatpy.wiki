@@ -35,7 +35,7 @@
 
 #### Beverage
 
-~~~ json
+~~~ python
 {
   "name": str,
   "created": datetime.datetime.now(),
@@ -44,7 +44,7 @@
 ~~~
 
 #### User
-~~~ json
+~~~ python
 {
   "username": str,
   "password": str,
@@ -58,7 +58,7 @@
 
 #### Transaction
 
-~~~ json
+~~~ python
 {
   "username": str,
   "beverage": str,
