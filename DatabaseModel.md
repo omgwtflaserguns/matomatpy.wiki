@@ -31,3 +31,38 @@
 * name
 * price
 
+# MongoDB Sketch
+
+#### Beverage
+
+~~~ json
+{
+  "name": str,
+  "created": datetime.datetime.now(),
+  "price": float
+}
+~~~
+
+#### User
+~~~ json
+{
+  "username": str,
+  "password": str,
+  "roles": list,  # ["adduser", "otherrole"]
+  "created": datetime.datetime.now(),
+  "active": bool,
+  "rfid": str,
+  "balance": float,
+}
+~~~
+
+#### Transaction
+
+~~~ json
+{
+  "username": str,
+  "beverage": str,
+  "price": float,
+  "created": datetime.datetime.now(),
+}
+~~~
