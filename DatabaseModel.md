@@ -1,18 +1,16 @@
 # Database Model
 
 #### Interaction
-* id
 * user -> User
 * order -> Order
 * description
 * timestamp
 
 #### User
-* id
+* name
 * role -> Role
-* created -> Interaction
-* deleted -> Interaction
-* username
+* created
+* deleted
 * password
 * rfid
 * balance
@@ -23,15 +21,13 @@
 * rights - []
 
 #### Order
-* id
 * user -> User
 * beverage -> Beverage
 * price
 
 #### Beverage
-* id
-* created -> Interaction
-* deleted -> Interaction
+* created
+* deleted
 * name
 * price
 
