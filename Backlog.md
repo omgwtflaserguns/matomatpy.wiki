@@ -34,6 +34,7 @@ Default Roles:
 * Usable in default console size
 * ASCII-Logo
 * Shown on SSH Connection
+* Rendered in fitting size with [pyfiglet](https://github.com/pwaller/pyfiglet)
 
 #### Login
 * RFID
