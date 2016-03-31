@@ -3,6 +3,8 @@
 #### All Data in Persistent DB
 See [Database Model](DatabaseModel)
 
+#### Show Current Time
+
 #### Role Based Rights 
 Rights:
 * bb - Buy beverages
